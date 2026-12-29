@@ -4,7 +4,7 @@
 >
 > The original instructions are below.
 
-In this workshop, you will have the opportunity to work with a database...
+In this workshop, you will have the opportunity to work with a database containing information about products and orders.
 
 ---
 

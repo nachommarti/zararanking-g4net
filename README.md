@@ -1,6 +1,10 @@
 # Inditex ZARA Boost workshop
 
-In this workshop, you will have the opportunity to work with a database containing information about products and orders.
+> Workshop run by Zara's tech team (Inditex) at the Universitat Politècnica de València (UPV) in April 2023. We solved the backend exercise together as a group, in the same room, so the commit is under a teammate's account.
+>
+> The original instructions are below.
+
+In this workshop, you will have the opportunity to work with a database...
 
 ---
 
